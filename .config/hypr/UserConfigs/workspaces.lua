@@ -18,3 +18,5 @@
 hl.workspace_rule({ workspace = "6", monitor = "eDP-1", layout = "dwindle" })
 hl.workspace_rule({ workspace = "4", monitor = "eDP-1", layout = "dwindle" })
 hl.workspace_rule({ workspace = "3", monitor = "eDP-1", layout = "dwindle" })
+hl.workspace_rule({ workspace = "7", monitor = "eDP-1", layout = "dwindle" })
+hl.workspace_rule({ workspace = "9", monitor = "eDP-1", layout = "dwindle" })
